@@ -1,18 +1,152 @@
-<codeBlock language="html" editable>
-  <!doctype html>
-  <html lang="en">
-    <head>
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-      <title>Naine first webpage</title>
+    <title>Naine first webpage</title>
 
-      <link rel="stylesheet" href="style.css" />
-      <script src="script.js" defer></script>
-    </head>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
 
-    <body>
+  <body>
+    <a href="#main-content" class="skip-link"> Skip to main content </a>
+
+    <header>
       <h1 id="greeting">Loading..</h1>
-    </body>
-  </html>
-</codeBlock>
+
+      <nav>
+        <ul>
+          <li>
+            <a href="#schedule" aria-current="location">Office Hours</a>
+          </li>
+          <li><a href="#feedback">Send Feedback</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Office Hours Section -->
+      <section id="schedule">
+        <h2>Office Hours</h2>
+
+        <table>
+          <caption>
+            Weekly office hours
+          </caption>
+
+          <thead>
+            <tr>
+              <th scope="col">Day</th>
+              <th scope="col">Time</th>
+              <th scope="col">Location</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Monday</td>
+              <td>
+                <time datetime="10:00">10:00</time> -
+                <time datetime="11:00">11:00</time>
+              </td>
+              <td>Room 214</td>
+            </tr>
+
+            <tr>
+              <td>Wednesday</td>
+              <td>
+                <time datetime="12:00">12:00</time> -
+                <time datetime="13:00">13:00</time>
+              </td>
+              <td>Room 214</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <figure>
+          <svg
+            role="img"
+            aria-labelledby="pin-title"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+          >
+            <title id="pin-title">Location pin</title>
+            <path
+              d="M12 2C8.7 2 6 4.7 6 8c0 4.5 6 14 6 14s6-9.5 6-14c0-3.3-2.7-6-6-6z"
+              fill="#743089"
+            />
+            <circle cx="12" cy="8" r="2" fill="white" />
+          </svg>
+
+          <figcaption>All office hours are held in Room 214.</figcaption>
+        </figure>
+      </section>
+
+      <!-- Decorative SVG divider -->
+      <svg aria-hidden="true" width="80" height="4" viewBox="0 0 80 4">
+        <rect width="80" height="4" rx="2" fill="#743089" />
+      </svg>
+
+      <!-- Send Feedback Section -->
+      <section id="feedback">
+        <h2>Send Feedback</h2>
+
+        <form>
+          <!-- Name field -->
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" required />
+
+          <label for="email">Your Email</label>
+
+          <div class="email-row">
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              aria-describedby="email-hint"
+            />
+
+            <span id="email-hint">
+              <span class="info-icon" aria-hidden="true">ⓘ</span>
+              We will only use this to reply to you.
+            </span>
+          </div>
+
+          <!-- Topic selection -->
+          <fieldset>
+            <legend>Topic</legend>
+
+            <input type="radio" id="general" name="topic" value="general" />
+            <label for="general">General</label>
+
+            <input type="radio" id="question" name="topic" value="question" />
+            <label for="question">Question</label>
+
+            <input
+              type="radio"
+              id="suggestion"
+              name="topic"
+              value="suggestion"
+            />
+            <label for="suggestion">Suggestion</label>
+          </fieldset>
+
+          <!-- Message field -->
+          <label for="message">Your Message</label>
+          <textarea id="message" name="message" required></textarea>
+
+          <!-- Submit button -->
+          <button type="submit">Submit Feedback</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <address>Contact me: Pennsylvania Avenue NW, Washington, DC</address>
+    </footer>
+  </body>
+</html>

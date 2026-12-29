@@ -1,10 +1,239 @@
+/* General page styling */
 body {
-  color: #743089;
+  background-color: #faf7fc;
+  color: #333333;
   font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
-  text-align: center;
-  padding: 10px;
+  padding: 20px;
+  margin: 0;
 }
 
+/* Main heading */
 h1 {
-  font-size: 30px;
+  color: #743089;
+  font-size: 32px;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Navigation */
+nav {
+  background-color: #f0e5f5;
+  padding: 15px;
+  text-align: center;
+  border: 1px solid #d9c2e2;
+}
+
+nav ul {
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+}
+
+nav li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav a,
+nav a:visited {
+  color: #8a00c2;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #743089;
+  text-decoration: underline;
+}
+
+/* Section headings */
+h2 {
+  color: #743089;
+  font-size: 26px;
+  margin-top: 30px;
+}
+
+/* Office hours table */
+table {
+  border-collapse: collapse;
+  margin-top: 15px;
+  background-color: #ffffff;
+}
+
+th,
+td {
+  border: 1px solid #d9c2e2;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #f0e5f5;
+  color: #743089;
+}
+
+caption {
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #743089;
+}
+
+/* Footer */
+footer {
+  margin-top: 30px;
+  padding: 15px;
+  background-color: #f0e5f5;
+  border: 1px solid #d9c2e2;
+}
+
+address {
+  color: #743089;
+}
+
+/* Skip link */
+.skip-link,
+.skip-link:visited {
+  color: #8a00c2;
+  text-decoration: none;
+}
+
+.skip-link:hover {
+  color: #743089;
+  text-decoration: underline;
+}
+
+/* Keep the table and location figure side by side */
+table,
+figure {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+figure {
+  margin: 15px 0 15px 30px;
+}
+
+figure svg,
+figcaption {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+figcaption {
+  margin-left: 8px;
+}
+
+/* Decorative SVG divider */
+main > svg {
+  display: block;
+  margin: 25px auto;
+}
+
+/* Feedback form spacing */
+#feedback {
+  margin-top: 35px;
+}
+
+#feedback h2 {
+  margin-bottom: 20px;
+}
+
+/* Name and email fields */
+#feedback form > label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 6px;
+}
+
+#feedback input[type="text"],
+#feedback input[type="email"] {
+  padding: 9px;
+  width: 280px;
+  border: 1px solid #cbb6d6;
+}
+
+/* Topic radio group */
+fieldset {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 15px;
+  border: 1px solid #d9c2e2;
+}
+
+legend {
+  color: #743089;
+  font-weight: bold;
+}
+
+fieldset label {
+  margin-right: 15px;
+}
+
+/* Message box */
+textarea {
+  display: block;
+  width: 400px;
+  height: 100px;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #cbb6d6;
+}
+
+/* Submit button */
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #743089;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #8a00c2;
+}
+
+/* Email information hint */
+.email-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+#email-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #333333;
+}
+
+.info-icon {
+  color: #743089;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Visible keyboard focus indicators */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #743089;
+  outline-offset: 3px;
+}
+
+/* Hide skip link until keyboard focus */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 20px;
+  background-color: #ffffff;
+  color: #743089;
+  padding: 10px;
+  border: 2px solid #743089;
+  z-index: 1000;
+}
+
+.skip-link:focus {
+  top: 10px;
 }
